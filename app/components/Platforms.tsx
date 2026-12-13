@@ -1,4 +1,16 @@
-import { ArrowUpRight, CalendarCheck, GraduationCap, Layers } from "lucide-react";
+import { ArrowUpRight, CalendarCheck, Check, GraduationCap, Layers } from "lucide-react";
+
+const kursModVidenFeatures = [
+  "Samlet portal for udbydere, undervisere og kursister",
+  "Nem online tilmelding og betaling",
+  "Overblik over hold, deltagere og kursusstyring",
+];
+
+const bookTidHosFeatures = [
+  "Fleksibelt multi-tenant bookingsystem til B2B",
+  "Effektiv ressourcestyring og kalenderbooking",
+  "Dansk og international drift via booktimeat.com og .eu",
+];
 
 export function Platforms() {
   return (
@@ -47,6 +59,21 @@ export function Platforms() {
                 undervisere og kursister med nem tilmelding, betaling og
                 kursusstyring.
               </p>
+
+              <ul className="mt-5 space-y-2 border-t border-zinc-100 pt-5">
+                {kursModVidenFeatures.map((feature) => (
+                  <li
+                    key={feature}
+                    className="flex items-start gap-2.5 text-xs leading-relaxed text-zinc-600"
+                  >
+                    <Check
+                      className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#65a30d]"
+                      aria-hidden="true"
+                    />
+                    <span>{feature}</span>
+                  </li>
+                ))}
+              </ul>
             </div>
 
             <div className="mt-8 border-t border-zinc-100 pt-6">
@@ -54,6 +81,7 @@ export function Platforms() {
                 href="https://kursmodviden.dk"
                 target="_blank"
                 rel="noopener"
+                aria-label="Besøg kursmodviden.dk — Kurs Mod Viden digital kursusportal"
                 className="inline-flex w-full items-center justify-between rounded-md border border-zinc-950 bg-zinc-950 px-4 py-2.5 text-sm font-medium text-white transition-colors hover:bg-zinc-800"
               >
                 <span>Besøg kursmodviden.dk</span>
@@ -85,6 +113,21 @@ export function Platforms() {
                 virksomheder og organisationer med behov for effektiv
                 ressourcestyring og kalenderbooking.
               </p>
+
+              <ul className="mt-5 space-y-2 border-t border-zinc-100 pt-5">
+                {bookTidHosFeatures.map((feature) => (
+                  <li
+                    key={feature}
+                    className="flex items-start gap-2.5 text-xs leading-relaxed text-zinc-600"
+                  >
+                    <Check
+                      className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#65a30d]"
+                      aria-hidden="true"
+                    />
+                    <span>{feature}</span>
+                  </li>
+                ))}
+              </ul>
             </div>
 
             <div className="mt-8 border-t border-zinc-100 pt-6">
@@ -92,6 +135,7 @@ export function Platforms() {
                 href="https://booktidhos.dk"
                 target="_blank"
                 rel="noopener"
+                aria-label="Besøg booktidhos.dk — BookTidHos bookingsystem"
                 className="inline-flex w-full items-center justify-between rounded-md border border-zinc-950 bg-zinc-950 px-4 py-2.5 text-sm font-medium text-white transition-colors hover:bg-zinc-800"
               >
                 <span>Besøg booktidhos.dk</span>

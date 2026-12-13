@@ -1,0 +1,24 @@
+# Munk Tech
+
+> Dansk software- og SaaS-virksomhed, der udvikler og driver brugervenlige digitale platforme til erhverv og uddannelse.
+
+- Website: https://munktech.dk
+- Ejer / Stifter: Jan Munk
+- CVR: 45542211
+- E-mail: jm@munktech.dk
+- Telefon: +45 5180 5191
+
+## Platforme ejet og drevet af Munk Tech
+
+### Kurs Mod Viden
+- URL: https://kursmodviden.dk
+- Kategori: Digital kursusportal (EdTech / SaaS)
+- Målgruppe: Kursusudbydere, undervisere og kursister i Danmark
+- Beskrivelse: En samlet digital kursusportal, der forbinder kursusudbydere, undervisere og kursister med nem tilmelding, betaling og kursusstyring.
+
+### BookTidHos / BookTimeAt
+- Primær dansk URL: https://booktidhos.dk
+- Internationale URL'er: https://booktimeat.com og https://booktimeat.eu
+- Kategori: Multi-tenant bookingsystem (B2B / SaaS)
+- Målgruppe: Virksomheder, klinikker, behandlere og organisationer med behov for ressourcestyring og kalenderbooking
+- Beskrivelse: Fleksibelt og skalerbart multi-tenant bookingsystem til virksomheder og organisationer med behov for effektiv ressourcestyring og kalenderbooking.
