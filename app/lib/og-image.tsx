@@ -1,13 +1,15 @@
 import { ImageResponse } from "next/og";
+import { type Locale, siteContent } from "../lib/i18n";
 
-export const alt = "Munk Tech | Digitale platforme og SaaS-løsninger";
-export const size = {
+export const ogSize = {
   width: 1200,
   height: 630,
 };
-export const contentType = "image/png";
 
-export default function OpenGraphImage() {
+export function createOgImage(locale: Locale) {
+  const isEn = locale === "en";
+  const t = siteContent[locale];
+
   return new ImageResponse(
     (
       <div
@@ -53,7 +55,7 @@ export default function OpenGraphImage() {
               maxWidth: "960px",
             }}
           >
-            Brugervenlige digitale platforme og SaaS-løsninger bygget til at holde.
+            {t.hero.heading}
           </div>
           <div
             style={{
@@ -62,7 +64,9 @@ export default function OpenGraphImage() {
               maxWidth: "820px",
             }}
           >
-            Driftssikre systemer til erhverv og uddannelse.
+            {isEn
+              ? "Reliable software systems for business and education."
+              : "Driftssikre systemer til erhverv og uddannelse."}
           </div>
         </div>
 
@@ -84,12 +88,14 @@ export default function OpenGraphImage() {
             <span style={{ color: "#76B82A" }}>·</span>
             <span>booktimeat.com</span>
           </div>
-          <span style={{ color: "#71717a" }}>munktech.dk</span>
+          <span style={{ color: "#71717a" }}>
+            {isEn ? "munktech.dk/en" : "munktech.dk"}
+          </span>
         </div>
       </div>
     ),
     {
-      ...size,
+      ...ogSize,
     }
   );
 }

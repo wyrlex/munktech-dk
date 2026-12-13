@@ -1,5 +1,6 @@
 import { cacheLife } from "next/cache";
 import { ArrowUpRight, Mail, Phone } from "lucide-react";
+import { type Locale, siteContent } from "../lib/i18n";
 
 async function getCurrentYear() {
   "use cache";
@@ -14,22 +15,23 @@ const platformLinks = [
   { label: "booktimeat.eu", href: "https://booktimeat.eu" },
 ];
 
-export async function ContactFooter() {
+export async function ContactFooter({ locale }: { locale: Locale }) {
   const currentYear = await getCurrentYear();
+  const t = siteContent[locale].contact;
+
   return (
     <footer id="kontakt" className="scroll-mt-16 bg-zinc-50">
       <div className="mx-auto max-w-6xl px-6 py-20 sm:py-24">
         <div className="flex flex-col justify-between gap-10 rounded-lg border border-zinc-200 bg-white p-8 sm:flex-row sm:items-center sm:p-10">
           <div className="max-w-xl">
             <p className="font-mono text-xs uppercase tracking-widest text-zinc-500">
-              04 / Kontakt
+              {t.eyebrow}
             </p>
             <h2 className="mt-3 text-2xl font-semibold tracking-tight text-zinc-950 sm:text-3xl">
-              Tag kontakt til Munk Tech
+              {t.heading}
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-zinc-600 sm:text-base">
-              Har du spørgsmål til vores platforme, samarbejde eller kommende
-              løsninger, er du velkommen til at skrive eller ringe direkte.
+              {t.intro}
             </p>
           </div>
 
@@ -54,14 +56,16 @@ export async function ContactFooter() {
 
         <div className="mt-14 flex flex-col justify-between gap-6 border-t border-zinc-200 pt-8 text-sm text-zinc-500 sm:flex-row sm:items-center">
           <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
-            <span className="font-medium text-zinc-900">© {currentYear} Munk Tech</span>
+            <span className="font-medium text-zinc-900">
+              © {currentYear} Munk Tech
+            </span>
             <span className="text-xs text-zinc-500">Jan Munk</span>
             <span className="font-mono text-xs text-zinc-500">
               CVR: 45542211
             </span>
           </div>
 
-          <nav aria-label="Platformlinks" className="flex flex-wrap items-center gap-x-6 gap-y-2">
+          <nav aria-label={t.footerNavLabel} className="flex flex-wrap items-center gap-x-6 gap-y-2">
             {platformLinks.map((link) => (
               <a
                 key={link.href}

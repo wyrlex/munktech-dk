@@ -7,6 +7,24 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: new Date("2026-12-13"),
       changeFrequency: "monthly",
       priority: 1,
+      alternates: {
+        languages: {
+          da: "https://munktech.dk",
+          en: "https://munktech.dk/en",
+        },
+      },
+    },
+    {
+      url: "https://munktech.dk/en",
+      lastModified: new Date("2026-12-13"),
+      changeFrequency: "monthly",
+      priority: 0.9,
+      alternates: {
+        languages: {
+          da: "https://munktech.dk",
+          en: "https://munktech.dk/en",
+        },
+      },
     },
   ];
 }

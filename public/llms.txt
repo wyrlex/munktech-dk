@@ -1,24 +1,25 @@
 # Munk Tech
 
-> Dansk software- og SaaS-virksomhed, der udvikler og driver brugervenlige digitale platforme til erhverv og uddannelse.
+> Danish software and SaaS company developing and operating user-friendly digital platforms for business and education.
 
-- Website: https://munktech.dk
-- Ejer / Stifter: Jan Munk
-- CVR: 45542211
-- E-mail: jm@munktech.dk
-- Telefon: +45 5180 5191
+- Website (Danish): https://munktech.dk
+- Website (English): https://munktech.dk/en
+- Founder / Owner: Jan Munk
+- CVR (Danish Business Registration): 45542211
+- Email: jm@munktech.dk
+- Phone: +45 5180 5191
 
-## Platforme ejet og drevet af Munk Tech
+## Platforms owned and operated by Munk Tech
 
 ### Kurs Mod Viden
 - URL: https://kursmodviden.dk
-- Kategori: Digital kursusportal (EdTech / SaaS)
-- Målgruppe: Kursusudbydere, undervisere og kursister i Danmark
-- Beskrivelse: En samlet digital kursusportal, der forbinder kursusudbydere, undervisere og kursister med nem tilmelding, betaling og kursusstyring.
+- Category: Digital course portal (EdTech / SaaS)
+- Audience: Course providers, instructors, and students in Denmark
+- Description: A unified digital course portal connecting course providers, instructors, and learners with seamless registration, payments, and course management.
 
 ### BookTidHos / BookTimeAt
-- Primær dansk URL: https://booktidhos.dk
-- Internationale URL'er: https://booktimeat.com og https://booktimeat.eu
-- Kategori: Multi-tenant bookingsystem (B2B / SaaS)
-- Målgruppe: Virksomheder, klinikker, behandlere og organisationer med behov for ressourcestyring og kalenderbooking
-- Beskrivelse: Fleksibelt og skalerbart multi-tenant bookingsystem til virksomheder og organisationer med behov for effektiv ressourcestyring og kalenderbooking.
+- Primary Danish URL: https://booktidhos.dk
+- International URLs: https://booktimeat.com and https://booktimeat.eu
+- Category: Multi-tenant booking system (B2B / SaaS)
+- Audience: Businesses, clinics, and organizations needing resource management and calendar scheduling
+- Description: Flexible and scalable multi-tenant booking system for businesses and organizations requiring efficient resource management and calendar scheduling.

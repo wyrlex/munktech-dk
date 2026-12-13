@@ -1,18 +1,9 @@
 import { ArrowUpRight, CalendarCheck, Check, GraduationCap, Layers } from "lucide-react";
+import { type Locale, siteContent } from "../lib/i18n";
 
-const kursModVidenFeatures = [
-  "Samlet portal for udbydere, undervisere og kursister",
-  "Nem online tilmelding og betaling",
-  "Overblik over hold, deltagere og kursusstyring",
-];
+export function Platforms({ locale }: { locale: Locale }) {
+  const t = siteContent[locale].platforms;
 
-const bookTidHosFeatures = [
-  "Fleksibelt multi-tenant bookingsystem til B2B",
-  "Effektiv ressourcestyring og kalenderbooking",
-  "Dansk og international drift via booktimeat.com og .eu",
-];
-
-export function Platforms() {
   return (
     <section
       id="platforme"
@@ -22,17 +13,16 @@ export function Platforms() {
       <div className="mx-auto max-w-6xl px-6">
         <div className="max-w-2xl">
           <p className="font-mono text-xs uppercase tracking-widest text-zinc-500">
-            01 / Platforme
+            {t.eyebrow}
           </p>
           <h2
             id="platforme-heading"
             className="mt-3 text-3xl font-semibold tracking-tight text-zinc-950 sm:text-4xl"
           >
-            Vores Platforme
+            {t.heading}
           </h2>
           <p className="mt-4 text-base leading-relaxed text-zinc-600">
-            Selvstændige SaaS-produkter udviklet og drevet under Munk Tech, som
-            hver især er skabt til at løse konkrete opgaver med høj pålidelighed.
+            {t.intro}
           </p>
         </div>
 
@@ -46,22 +36,20 @@ export function Platforms() {
                 </div>
                 <span className="inline-flex items-center gap-1.5 rounded-full border border-[#76B82A]/30 bg-[#76B82A]/10 px-2.5 py-0.5 font-mono text-[11px] font-medium text-[#4d7c16]">
                   <span className="h-1.5 w-1.5 rounded-full bg-[#76B82A]" aria-hidden="true" />
-                  Aktiv platform
+                  {t.activeBadge}
                 </span>
               </div>
 
               <h3 className="mt-6 text-xl font-semibold tracking-tight text-zinc-950">
-                Kurs Mod Viden
+                {t.kursModViden.name}
               </h3>
 
               <p className="mt-3 text-sm leading-relaxed text-zinc-600">
-                En samlet digital kursusportal, der forbinder kursusudbydere,
-                undervisere og kursister med nem tilmelding, betaling og
-                kursusstyring.
+                {t.kursModViden.description}
               </p>
 
               <ul className="mt-5 space-y-2 border-t border-zinc-100 pt-5">
-                {kursModVidenFeatures.map((feature) => (
+                {t.kursModViden.features.map((feature) => (
                   <li
                     key={feature}
                     className="flex items-start gap-2.5 text-xs leading-relaxed text-zinc-600"
@@ -81,10 +69,10 @@ export function Platforms() {
                 href="https://kursmodviden.dk"
                 target="_blank"
                 rel="noopener"
-                aria-label="Besøg kursmodviden.dk — Kurs Mod Viden digital kursusportal"
+                aria-label={t.kursModViden.ariaLabel}
                 className="inline-flex w-full items-center justify-between rounded-md border border-zinc-950 bg-zinc-950 px-4 py-2.5 text-sm font-medium text-white transition-colors hover:bg-zinc-800"
               >
-                <span>Besøg kursmodviden.dk</span>
+                <span>{t.kursModViden.cta}</span>
                 <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
               </a>
               <div className="hidden lg:mt-3 lg:block lg:min-h-10" aria-hidden="true" />
@@ -100,22 +88,20 @@ export function Platforms() {
                 </div>
                 <span className="inline-flex items-center gap-1.5 rounded-full border border-[#76B82A]/30 bg-[#76B82A]/10 px-2.5 py-0.5 font-mono text-[11px] font-medium text-[#4d7c16]">
                   <span className="h-1.5 w-1.5 rounded-full bg-[#76B82A]" aria-hidden="true" />
-                  Aktiv platform
+                  {t.activeBadge}
                 </span>
               </div>
 
               <h3 className="mt-6 text-xl font-semibold tracking-tight text-zinc-950">
-                BookTidHos / BookTimeAt
+                {t.bookTidHos.name}
               </h3>
 
               <p className="mt-3 text-sm leading-relaxed text-zinc-600">
-                Fleksibelt og skalerbart multi-tenant bookingsystem til
-                virksomheder og organisationer med behov for effektiv
-                ressourcestyring og kalenderbooking.
+                {t.bookTidHos.description}
               </p>
 
               <ul className="mt-5 space-y-2 border-t border-zinc-100 pt-5">
-                {bookTidHosFeatures.map((feature) => (
+                {t.bookTidHos.features.map((feature) => (
                   <li
                     key={feature}
                     className="flex items-start gap-2.5 text-xs leading-relaxed text-zinc-600"
@@ -135,15 +121,15 @@ export function Platforms() {
                 href="https://booktidhos.dk"
                 target="_blank"
                 rel="noopener"
-                aria-label="Besøg booktidhos.dk — BookTidHos bookingsystem"
+                aria-label={t.bookTidHos.ariaLabel}
                 className="inline-flex w-full items-center justify-between rounded-md border border-zinc-950 bg-zinc-950 px-4 py-2.5 text-sm font-medium text-white transition-colors hover:bg-zinc-800"
               >
-                <span>Besøg booktidhos.dk</span>
+                <span>{t.bookTidHos.cta}</span>
                 <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
               </a>
 
               <p className="mt-3 text-xs leading-relaxed text-zinc-500 lg:min-h-10">
-                Tilgængelig internationalt på{" "}
+                {t.bookTidHos.intlPrefix}{" "}
                 <a
                   href="https://booktimeat.com"
                   target="_blank"
@@ -152,7 +138,7 @@ export function Platforms() {
                 >
                   booktimeat.com
                 </a>{" "}
-                og{" "}
+                {t.bookTidHos.intlAnd}{" "}
                 <a
                   href="https://booktimeat.eu"
                   target="_blank"
@@ -174,23 +160,22 @@ export function Platforms() {
                   <Layers className="h-5 w-5" aria-hidden="true" />
                 </div>
                 <span className="inline-flex items-center rounded-full border border-zinc-300 bg-white px-2.5 py-0.5 font-mono text-[11px] font-medium text-zinc-700">
-                  Under udvikling
+                  {t.devBadge}
                 </span>
               </div>
 
               <h3 className="mt-6 text-xl font-semibold tracking-tight text-zinc-950">
-                Nyt projekt på vej
+                {t.upcoming.name}
               </h3>
 
               <p className="mt-3 text-sm leading-relaxed text-zinc-600">
-                Vi arbejder løbende på nye digitale værktøjer og B2B-løsninger,
-                der forenkler komplekse arbejdsgange.
+                {t.upcoming.description}
               </p>
             </div>
 
             <div className="mt-8 border-t border-zinc-200/80 pt-6">
               <p className="flex h-[42px] items-center font-mono text-xs font-medium tracking-wide text-zinc-500">
-                Lanceres snart
+                {t.upcoming.status}
               </p>
               <div className="hidden lg:mt-3 lg:block lg:min-h-10" aria-hidden="true" />
             </div>

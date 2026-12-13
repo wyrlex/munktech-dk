@@ -1,4 +1,8 @@
-export function Faq() {
+import { type Locale, siteContent } from "../lib/i18n";
+
+export function Faq({ locale }: { locale: Locale }) {
+  const t = siteContent[locale].faq;
+
   return (
     <section
       id="faq"
@@ -8,23 +12,23 @@ export function Faq() {
       <div className="mx-auto max-w-6xl px-6">
         <div className="max-w-2xl">
           <p className="font-mono text-xs uppercase tracking-widest text-zinc-500">
-            03 / Spørgsmål og svar
+            {t.eyebrow}
           </p>
           <h2
             id="faq-heading"
             className="mt-3 text-3xl font-semibold tracking-tight text-zinc-950 sm:text-4xl"
           >
-            Ofte stillede spørgsmål
+            {t.heading}
           </h2>
         </div>
 
         <dl className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2">
           <div className="rounded-lg border border-zinc-200 bg-white p-7">
             <dt className="text-base font-semibold tracking-tight text-zinc-950">
-              Hvilke digitale platforme står Munk Tech bag?
+              {t.q1.question}
             </dt>
             <dd className="mt-3 text-sm leading-relaxed text-zinc-600">
-              Munk Tech udvikler og driver kursusportalen{" "}
+              {t.q1.part1}
               <a
                 href="https://kursmodviden.dk"
                 target="_blank"
@@ -32,8 +36,8 @@ export function Faq() {
                 className="font-medium text-zinc-900 underline decoration-zinc-300 underline-offset-2 hover:decoration-zinc-950"
               >
                 Kurs Mod Viden (kursmodviden.dk)
-              </a>{" "}
-              samt det skalerbare bookingsystem{" "}
+              </a>
+              {t.q1.part2}
               <a
                 href="https://booktidhos.dk"
                 target="_blank"
@@ -42,7 +46,7 @@ export function Faq() {
               >
                 BookTidHos (booktidhos.dk)
               </a>
-              , der internationalt udbydes som{" "}
+              {t.q1.part3}
               <a
                 href="https://booktimeat.com"
                 target="_blank"
@@ -50,8 +54,8 @@ export function Faq() {
                 className="font-medium text-zinc-900 underline decoration-zinc-300 underline-offset-2 hover:decoration-zinc-950"
               >
                 booktimeat.com
-              </a>{" "}
-              og{" "}
+              </a>
+              {t.q1.part4}
               <a
                 href="https://booktimeat.eu"
                 target="_blank"
@@ -60,15 +64,16 @@ export function Faq() {
               >
                 booktimeat.eu
               </a>
-              .
+              {t.q1.part5}
             </dd>
           </div>
 
           <div className="rounded-lg border border-zinc-200 bg-white p-7">
             <dt className="text-base font-semibold tracking-tight text-zinc-950">
-              Hvem er Kurs Mod Viden bygget til?
+              {t.q2.question}
             </dt>
             <dd className="mt-3 text-sm leading-relaxed text-zinc-600">
+              {t.q2.part1}
               <a
                 href="https://kursmodviden.dk"
                 target="_blank"
@@ -76,18 +81,17 @@ export function Faq() {
                 className="font-medium text-zinc-900 underline decoration-zinc-300 underline-offset-2 hover:decoration-zinc-950"
               >
                 Kurs Mod Viden
-              </a>{" "}
-              er målrettet kursusudbydere, undervisere og kursister, der ønsker
-              en samlet digital platform med nem tilmelding, betaling og
-              overskuelig kursusstyring.
+              </a>
+              {t.q2.part2}
             </dd>
           </div>
 
           <div className="rounded-lg border border-zinc-200 bg-white p-7">
             <dt className="text-base font-semibold tracking-tight text-zinc-950">
-              Hvad kan bookingsystemet BookTidHos / BookTimeAt?
+              {t.q3.question}
             </dt>
             <dd className="mt-3 text-sm leading-relaxed text-zinc-600">
+              {t.q3.part1}
               <a
                 href="https://booktidhos.dk"
                 target="_blank"
@@ -95,10 +99,8 @@ export function Faq() {
                 className="font-medium text-zinc-900 underline decoration-zinc-300 underline-offset-2 hover:decoration-zinc-950"
               >
                 BookTidHos
-              </a>{" "}
-              er et multi-tenant bookingsystem til virksomheder og
-              organisationer, der har brug for effektiv kalenderbooking og
-              ressourcestyring på dansk eller internationalt via{" "}
+              </a>
+              {t.q3.part2}
               <a
                 href="https://booktimeat.com"
                 target="_blank"
@@ -106,8 +108,8 @@ export function Faq() {
                 className="font-medium text-zinc-900 underline decoration-zinc-300 underline-offset-2 hover:decoration-zinc-950"
               >
                 booktimeat.com
-              </a>{" "}
-              og{" "}
+              </a>
+              {t.q3.part3}
               <a
                 href="https://booktimeat.eu"
                 target="_blank"
@@ -116,31 +118,30 @@ export function Faq() {
               >
                 booktimeat.eu
               </a>
-              .
+              {t.q3.part4}
             </dd>
           </div>
 
           <div className="rounded-lg border border-zinc-200 bg-white p-7">
             <dt className="text-base font-semibold tracking-tight text-zinc-950">
-              Hvem står bag Munk Tech, og hvordan tager jeg kontakt?
+              {t.q4.question}
             </dt>
             <dd className="mt-3 text-sm leading-relaxed text-zinc-600">
-              Munk Tech (CVR 45542211) drives af Jan Munk. Du kan skrive direkte
-              til{" "}
+              {t.q4.part1}
               <a
                 href="mailto:jm@munktech.dk"
                 className="font-medium text-zinc-900 underline decoration-zinc-300 underline-offset-2 hover:decoration-zinc-950"
               >
                 jm@munktech.dk
-              </a>{" "}
-              eller ringe på{" "}
+              </a>
+              {t.q4.part2}
               <a
                 href="tel:+4551805191"
                 className="font-medium text-zinc-900 underline decoration-zinc-300 underline-offset-2 hover:decoration-zinc-950"
               >
                 +45 5180 5191
               </a>
-              .
+              {t.q4.part3}
             </dd>
           </div>
         </dl>

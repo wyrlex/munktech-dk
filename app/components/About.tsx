@@ -1,29 +1,9 @@
 import Image from "next/image";
+import { type Locale, siteContent } from "../lib/i18n";
 
-const pillars = [
-  {
-    title: "Høj oppetid",
-    description:
-      "Driftssikker arkitektur og løbende overvågning, så kritiske arbejdsgange fungerer stabilt i hverdagen.",
-  },
-  {
-    title: "Moderne webteknologi",
-    description:
-      "Hurtige brugerflader og skalerbare systemer bygget på gennemprøvede standarder og ren kode.",
-  },
-  {
-    title: "Datasikkerhed",
-    description:
-      "Ansvarlig håndtering af data med fokus på adgangskontrol, kryptering og europæiske krav.",
-  },
-  {
-    title: "Tæt dialog med brugerne",
-    description:
-      "Produkterne udvikles i løbende samarbejde med de virksomheder og undervisere, der bruger dem dagligt.",
-  },
-];
+export function About({ locale }: { locale: Locale }) {
+  const t = siteContent[locale].about;
 
-export function About() {
   return (
     <section
       id="om"
@@ -34,25 +14,23 @@ export function About() {
         <div className="grid grid-cols-1 items-start gap-12 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-5">
             <p className="font-mono text-xs uppercase tracking-widest text-zinc-500">
-              02 / Om Munk Tech
+              {t.eyebrow}
             </p>
             <h2
               id="om-heading"
               className="mt-3 text-3xl font-semibold tracking-tight text-zinc-950 sm:text-4xl"
             >
-              Software bygget med omtanke for drift og brugere.
+              {t.heading}
             </h2>
             <p className="mt-5 text-base leading-relaxed text-zinc-600">
-              Munk Tech er det tekniske fundament bag vores SaaS-platforme. Vi
-              prioriterer enkle arbejdsgange, forudsigelig drift og løsninger, der
-              skaber reel værdi fra dag ét.
+              {t.intro}
             </p>
 
             <div className="mt-8 flex items-center gap-4 rounded-lg border border-zinc-200 bg-zinc-50/70 p-3.5">
               <div className="relative h-20 w-16 shrink-0 overflow-hidden rounded-md border border-zinc-200 bg-zinc-950">
                 <Image
                   src="/images/jan-munk.jpg"
-                  alt="Jan Munk, stifter af Munk Tech"
+                  alt={t.founderAlt}
                   fill
                   sizes="64px"
                   className="object-cover object-top"
@@ -65,21 +43,19 @@ export function About() {
                     aria-hidden="true"
                   />
                   <span className="font-mono text-[11px] uppercase tracking-wider text-zinc-500">
-                    Bag Munk Tech
+                    {t.founderEyebrow}
                   </span>
                 </div>
                 <p className="mt-1 text-base font-semibold tracking-tight text-zinc-950">
                   Jan Munk
                 </p>
-                <p className="text-xs text-zinc-600">
-                  Stifter &amp; softwareudvikler
-                </p>
+                <p className="text-xs text-zinc-600">{t.founderRole}</p>
               </div>
             </div>
           </div>
 
           <div className="grid grid-cols-1 gap-px overflow-hidden rounded-lg border border-zinc-200 bg-zinc-200 sm:grid-cols-2 lg:col-span-7">
-            {pillars.map((pillar) => (
+            {t.pillars.map((pillar) => (
               <div key={pillar.title} className="bg-white p-6 sm:p-7">
                 <h3 className="text-base font-semibold tracking-tight text-zinc-950">
                   {pillar.title}
