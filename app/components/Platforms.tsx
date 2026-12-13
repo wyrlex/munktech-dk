@@ -1,5 +1,39 @@
 import { ArrowUpRight, CalendarCheck, Check, GraduationCap, Layers } from "lucide-react";
+import { getPlatformHealth } from "../lib/health";
 import { type Locale, siteContent } from "../lib/i18n";
+
+async function StatusBadge({
+  url,
+  locale,
+}: {
+  url: string;
+  locale: Locale;
+}) {
+  const t = siteContent[locale].platforms;
+  const health = await getPlatformHealth(url);
+
+  if (health.ok) {
+    return (
+      <span
+        title={`${t.statusTitlePrefix} ${url}`}
+        className="inline-flex items-center gap-1.5 rounded-full border border-[#76B82A]/30 bg-[#76B82A]/10 px-2.5 py-0.5 font-mono text-[11px] font-medium text-[#4d7c16]"
+      >
+        <span className="h-1.5 w-1.5 rounded-full bg-[#76B82A]" aria-hidden="true" />
+        <span>{t.statusOnline}</span>
+      </span>
+    );
+  }
+
+  return (
+    <span
+      title={`${t.statusTitlePrefix} ${url}`}
+      className="inline-flex items-center gap-1.5 rounded-full border border-amber-200 bg-amber-50 px-2.5 py-0.5 font-mono text-[11px] font-medium text-amber-800"
+    >
+      <span className="h-1.5 w-1.5 rounded-full bg-amber-500" aria-hidden="true" />
+      <span>{t.statusOffline}</span>
+    </span>
+  );
+}
 
 export function Platforms({ locale }: { locale: Locale }) {
   const t = siteContent[locale].platforms;
@@ -34,10 +68,7 @@ export function Platforms({ locale }: { locale: Locale }) {
                 <div className="flex h-10 w-10 items-center justify-center rounded-md border border-zinc-200 bg-zinc-50 text-zinc-900">
                   <GraduationCap className="h-5 w-5" aria-hidden="true" />
                 </div>
-                <span className="inline-flex items-center gap-1.5 rounded-full border border-[#76B82A]/30 bg-[#76B82A]/10 px-2.5 py-0.5 font-mono text-[11px] font-medium text-[#4d7c16]">
-                  <span className="h-1.5 w-1.5 rounded-full bg-[#76B82A]" aria-hidden="true" />
-                  {t.activeBadge}
-                </span>
+                <StatusBadge url="https://kursmodviden.dk" locale={locale} />
               </div>
 
               <h3 className="mt-6 text-xl font-semibold tracking-tight text-zinc-950">
@@ -86,10 +117,7 @@ export function Platforms({ locale }: { locale: Locale }) {
                 <div className="flex h-10 w-10 items-center justify-center rounded-md border border-zinc-200 bg-zinc-50 text-zinc-900">
                   <CalendarCheck className="h-5 w-5" aria-hidden="true" />
                 </div>
-                <span className="inline-flex items-center gap-1.5 rounded-full border border-[#76B82A]/30 bg-[#76B82A]/10 px-2.5 py-0.5 font-mono text-[11px] font-medium text-[#4d7c16]">
-                  <span className="h-1.5 w-1.5 rounded-full bg-[#76B82A]" aria-hidden="true" />
-                  {t.activeBadge}
-                </span>
+                <StatusBadge url="https://booktidhos.dk" locale={locale} />
               </div>
 
               <h3 className="mt-6 text-xl font-semibold tracking-tight text-zinc-950">

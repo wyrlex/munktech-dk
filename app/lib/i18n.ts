@@ -47,6 +47,9 @@ export const siteContent = {
       intro:
         "Selvstændige SaaS-produkter udviklet og drevet under Munk Tech, som hver især er skabt til at løse konkrete opgaver med høj pålidelighed.",
       activeBadge: "Aktiv platform",
+      statusOnline: "Live tjek · Online",
+      statusOffline: "Live tjek · Driftsforstyrrelse",
+      statusTitlePrefix: "Live statustjek af",
       devBadge: "Under udvikling",
       kursModViden: {
         name: "Kurs Mod Viden",
@@ -198,6 +201,9 @@ export const siteContent = {
       intro:
         "Independent SaaS products built and operated by Munk Tech, each engineered to solve real operational tasks with high reliability.",
       activeBadge: "Active platform",
+      statusOnline: "Live check · Online",
+      statusOffline: "Live check · Unavailable",
+      statusTitlePrefix: "Live status check for",
       devBadge: "In development",
       kursModViden: {
         name: "Kurs Mod Viden",
